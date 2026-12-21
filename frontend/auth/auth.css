@@ -1,0 +1,385 @@
+
+/* KIO BANK AUTHENTICATION DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f1ff 0%, #f4f8ff 100%);
+    color: #0b2545;
+    min-height: 100vh;
+}
+
+
+/* HEADER */
+
+.auth-header {
+    min-height: 75px;
+    padding: 15px 8%;
+    background: linear-gradient(90deg, #002b5b 0%, #004c8f 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(0, 43, 91, 0.2);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+    background: #0070e0;
+    color: white;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #cfe4ff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* MAIN LAYOUT */
+
+.auth-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 65px auto;
+    display: grid;
+    grid-template-columns: 1fr 440px;
+    gap: 65px;
+    align-items: center;
+}
+
+.auth-info h1 {
+    font-size: clamp(35px, 5vw, 53px);
+    line-height: 1.2;
+    margin: 20px 0;
+    color: #102d53;
+}
+
+.auth-info h1 span {
+    color: #0878c9;
+}
+
+.eyebrow {
+    color: #0878c9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.auth-info > p {
+    max-width: 450px;
+    color: #687b91;
+    line-height: 1.8;
+}
+
+.security-note {
+    margin-top: 22px;
+    color: #425c75;
+    font-size: 14px;
+}
+
+.security-note span {
+    color: #07996c;
+    margin-right: 8px;
+}
+
+
+/* AUTH CARD */
+
+.auth-card {
+    background: white;
+    padding: 38px;
+    border-radius: 16px;
+    box-shadow: 0 12px 45px rgba(24,60,100,0.09);
+    border: 1px solid #e5edf5;
+}
+
+.card-heading {
+    margin-bottom: 28px;
+}
+
+.card-heading h2 {
+    font-size: 28px;
+    color: #102d53;
+    margin-bottom: 7px;
+}
+
+.card-heading p {
+    font-size: 13px;
+    color: #78879a;
+    line-height: 1.6;
+}
+
+
+/* INPUT FIELDS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #344c67;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9e2ed;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background: #ffffff;
+}
+
+.form-group input:focus {
+    border-color: #0878c9;
+    box-shadow: 0 0 0 3px rgba(8,120,201,0.10);
+}
+
+.password-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d9e2ed;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.password-wrapper input {
+    border: none;
+    box-shadow: none;
+}
+
+.password-wrapper input:focus {
+    box-shadow: none;
+}
+
+.toggle-password {
+    border: none;
+    background: white;
+    padding: 12px;
+    color: #0878c9;
+    font-weight: bold;
+}
+
+.error {
+    display: block;
+    color: #d33b3b;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.form-group input.invalid {
+    border-color: #d33b3b;
+}
+
+
+/* OPTIONS */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    font-size: 12px;
+}
+
+.remember, .terms {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64758a;
+}
+
+.form-options a {
+    color: #0878c9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.terms {
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+
+/* BUTTON */
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    background: #0878c9;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    background: #075b9b;
+}
+
+
+/* MESSAGES */
+
+.form-message {
+    margin-top: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.form-message.success {
+    color: #07845d;
+}
+
+.form-message.failure {
+    color: #c33333;
+}
+
+.auth-switch {
+    text-align: center;
+    font-size: 13px;
+    color: #758399;
+    margin-top: 25px;
+}
+
+.auth-switch a {
+    color: #0878c9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.demo-notice {
+    margin-top: 23px;
+    padding: 12px;
+    background: #eff6fc;
+    color: #58718b;
+    border-radius: 7px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* REGISTRATION */
+
+.register-container {
+    align-items: start;
+}
+
+.register-card {
+    padding: 32px;
+}
+
+.register-card .card-heading {
+    margin-bottom: 20px;
+}
+
+
+/* PASSWORD RECOVERY */
+
+.recovery-container {
+    width: 90%;
+    max-width: 480px;
+    margin: 90px auto;
+}
+
+.recovery-card {
+    text-align: center;
+}
+
+.recovery-card .form-group {
+    text-align: left;
+}
+
+.recovery-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+
+/* FOOTER */
+
+.auth-footer {
+    text-align: center;
+    padding: 25px;
+    color: #8291a4;
+    font-size: 12px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        max-width: 500px;
+    }
+
+    .auth-info {
+        text-align: center;
+    }
+
+    .auth-info > p {
+        margin: auto;
+    }
+
+    .register-container {
+        align-items: center;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .auth-header {
+        padding: 15px 5%;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .auth-container {
+        width: 94%;
+        margin: 35px auto;
+    }
+
+    .auth-card {
+        padding: 25px 19px;
+    }
+
+    .auth-info h1 {
+        font-size: 35px;
+    }
+
+    .form-options {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

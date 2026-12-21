@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KIO BANK | Create Account</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body>
+
+    <header class="auth-header">
+        <a href="../index.html" class="brand">
+            <span class="brand-icon">K</span>
+            KIO <strong>BANK</strong>
+        </a>
+
+        <a href="../index.html" class="back-home">
+            ← Back to Home
+        </a>
+    </header>
+
+
+    <main class="auth-container register-container">
+
+        <section class="auth-info">
+            <span class="eyebrow">JOIN KIO BANK</span>
+
+            <h1>Start Your<br>
+                <span>Banking Journey.</span>
+            </h1>
+
+            <p>
+                Create your customer profile and explore
+                our digital banking experience.
+            </p>
+
+            <div class="security-note">
+                <span>✓</span> Simple registration
+            </div>
+
+            <div class="security-note">
+                <span>✓</span> Secure account access
+            </div>
+        </section>
+
+
+        <section class="auth-card register-card">
+
+            <div class="card-heading">
+                <h2>Create Account</h2>
+                <p>Enter your details to register.</p>
+            </div>
+
+
+            <form id="registerForm" novalidate>
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                    >
+
+                    <small class="error" id="nameError"></small>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="regEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="regEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <small class="error" id="regEmailError"></small>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="10-digit mobile number"
+                        maxlength="10"
+                        inputmode="numeric"
+                        autocomplete="tel-national"
+                        required
+                    >
+
+                    <small class="error" id="phoneError"></small>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="regPassword">Create Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="regPassword"
+                            placeholder="Create a strong password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="regPassword"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                    <small class="error" id="regPasswordError"></small>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            data-target="confirmPassword"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                    <small class="error" id="confirmError"></small>
+                </div>
+
+
+                <label class="terms">
+                    <input type="checkbox" id="terms">
+                    I agree to the project terms and conditions.
+                </label>
+
+                <small class="error" id="termsError"></small>
+
+
+                <button type="submit" class="submit-btn">
+                    Create My Account →
+                </button>
+
+                <p class="form-message" id="registerMessage"
+                   aria-live="polite"></p>
+
+            </form>
+
+
+            <div class="auth-switch">
+                Already registered?
+                <a href="login.html">Login Here</a>
+            </div>
+
+            <div class="demo-notice">
+                Connected to KIO BANK MySQL backend.
+                A Savings Account is automatically opened upon registration.
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="auth-footer">
+        © <span class="current-year"></span> KIO BANK.
+        Educational software project.
+    </footer>
+
+    <script src="auth.js"></script>
+
+</body>
+</html>

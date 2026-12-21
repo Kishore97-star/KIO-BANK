@@ -1,0 +1,511 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+    color: #0b2545;
+    background: #f0f6ff;
+    line-height: 1.6;
+}
+
+button, a {
+    font-family: inherit;
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+button:active, .primary-btn:active, .secondary-btn:active {
+    transform: scale(0.97);
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    min-height: 82px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(90deg, #002b5b 0%, #004c8f 100%);
+    color: #ffffff;
+    box-shadow: 0 6px 24px rgba(0, 43, 91, 0.22);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo-icon {
+    background: #0070e0;
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 4px 12px rgba(0, 112, 224, 0.4);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #dbeafe;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.login-btn, .register-btn {
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-btn {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: transparent;
+    color: #ffffff;
+}
+
+.register-btn {
+    border: none;
+    background: #0070e0;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 112, 224, 0.35);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: #ffffff;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    background: linear-gradient(120deg, #f1f7fd, #ffffff);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #0878c9;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: #102d53;
+}
+
+.hero h1 span {
+    color: #0878c9;
+}
+
+.hero-content > p {
+    color: #65748b;
+    font-size: 16px;
+    max-width: 510px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn, .secondary-btn {
+    padding: 14px 24px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.primary-btn {
+    border: none;
+    color: white;
+    background: #0878c9;
+}
+
+.secondary-btn {
+    border: 1px solid #0878c9;
+    color: #0878c9;
+    background: white;
+}
+
+.primary-btn:hover, .register-btn:hover {
+    background: #075b9b;
+}
+
+.trust-text {
+    margin-top: 30px;
+    color: #52647a;
+    font-size: 12px;
+}
+
+.trust-text span {
+    color: #0c9a70;
+    margin-left: 12px;
+}
+
+
+/* HERO BANKING CARD */
+
+.hero-card {
+    width: 370px;
+    min-height: 265px;
+    padding: 30px;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(135deg, #092b55, #0878c9);
+    box-shadow: 0 20px 45px rgba(16,45,83,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-top, .card-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.hero-card > p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.hero-card h2 {
+    font-size: 35px;
+    line-height: 1.2;
+}
+
+.card-bottom {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* SECTION HEADINGS */
+
+.personal-section, .services-section {
+    padding: 85px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #102d53;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #728096;
+}
+
+
+/* PERSONAL BANKING CARDS */
+
+.personal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.personal-card {
+    padding: 30px;
+    border: 1px solid #e4edf6;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.personal-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.service-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: #e9f5ff;
+    color: #0878c9;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.personal-card h3 {
+    margin-bottom: 10px;
+}
+
+.personal-card p {
+    color: #728096;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.personal-card a {
+    color: #0878c9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+/* SERVICES */
+
+.services-section {
+    background: #f3f7fb;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-box {
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e4edf6;
+}
+
+.service-box span {
+    color: #0878c9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.service-box h3 {
+    margin: 15px 0 10px;
+}
+
+.service-box p {
+    font-size: 13px;
+    color: #728096;
+}
+
+
+/* ABOUT */
+
+.about-section {
+    padding: 90px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-section > div:first-child {
+    max-width: 600px;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: #102d53;
+}
+
+.about-section p {
+    color: #728096;
+}
+
+.about-highlight {
+    background: #102d53;
+    color: white;
+    padding: 40px;
+    border-radius: 15px;
+    min-width: 260px;
+}
+
+.about-highlight p {
+    color: #d4e1ef;
+    margin-top: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #102d53;
+    color: white;
+    padding: 55px 9% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-content h3 {
+    margin-bottom: 15px;
+}
+
+.footer-content p,
+.footer-content a {
+    display: block;
+    color: #d2deec;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.copyright {
+    border-top: 1px solid #36516f;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+    color: #d2deec;
+    font-size: 12px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-buttons {
+        margin-left: auto;
+        margin-top: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .personal-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-buttons {
+        width: 100%;
+    }
+
+    .nav-buttons button {
+        flex: 1;
+    }
+
+    .hero {
+        padding: 55px 6%;
+    }
+
+    .personal-section,
+    .services-section {
+        padding: 60px 6%;
+    }
+
+    .personal-grid,
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding: 60px 6%;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+}
+.nav-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+}
